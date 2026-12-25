@@ -1,0 +1,24 @@
+** Drc report for PCB_1.kicad_pcb **
+** Created on 2026-12-26T00:45:35 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: Footprint 'SW_SPDT_PCM12' does not match copy in library 'Button_Switch_SMD'
+    Local override; warning
+    @(40.4800 mm, 82.0000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint 'USB_Micro-B_Wuerth_629105150521' does not match copy in library 'Connector_USB'
+    Local override; warning
+    @(67.2500 mm, 91.5000 mm): Footprint J1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
